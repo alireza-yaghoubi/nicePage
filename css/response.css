@@ -1,0 +1,110 @@
+@media screen and (max-width: 838px) {
+  .top-box-m:nth-child(odd) {
+    margin-top: 0px;
+  }
+
+  .bax-lan-im {
+    width: 700px;
+    margin-left: 250px;
+  }
+  .nav-bar-icon-ham {
+    color: #ffffff;
+    background: #db3535;
+  }
+  .card {
+    width: 85vw;
+    max-width: 650px;
+  }
+  .bar1,
+  .bar2,
+  .bar3 {
+    background: #ffffff;
+  }
+  .box-red {
+    display: none;
+  }
+  .coll {
+    display: none;
+  }
+  .ll{
+    display: flex;
+   
+  }
+  .bax-BO-F {
+    margin-top: 500px;
+    margin-right: 300px;
+  }
+
+  .box-whait-t {
+    position: absolute;
+    background: #ffffff;
+    width: 100%;
+    height: 400px;
+    margin-left: 300px;
+    bottom: 15%;
+  }
+  .bax-i{
+margin-left: 150px;
+
+width: 230px;
+  }
+.te-ba-bu-l{
+ width: 400px;
+}
+
+.bax-i-r-h{
+  display: none;
+}
+  .b-u-f-r{
+    display: none;
+  }
+  .ii{
+    display: flex;
+  }
+  
+
+.nav-fo{
+  margin-left: 0px;
+}
+}
+@media screen and (max-width: 900px) {
+  .nav-fo{
+    margin-left: 0px;
+  }
+}
+@media screen and (max-width: 454px) {
+  .bax-lan-im {
+    margin-left: 370px;
+    width: 700px;
+  }
+  .img-landing {
+    width: 350px;
+    margin-left: 70px;
+  }
+  .card {
+    width: 85vw;
+    max-width: 550px;
+    margin-left: 25px;
+    margin-bottom: 30px;
+  }
+  .img-landing  {
+   width: 500px;
+   
+    
+  }
+  .card p {
+   
+   font-size: 12px;
+    
+  }
+  .gg{
+    
+margin-left: 100px;
+margin-right: 40px;
+  }
+  .bax-i{
+    margin-left: 180px;
+    
+    width: 230px;
+      }
+}
